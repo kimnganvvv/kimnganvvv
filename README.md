@@ -34,12 +34,9 @@ I am an **Information Technology Third-year Student** at **Ho Chi Minh City Open
       <img src="https://img.shields.io/badge/MS%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel">
     </td>
     <td valign="top" width="50%">
-      <h4>🗄️ Database Management & Backend</h4>
+      <h4>🗄️ Database Management</h4>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
       <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" alt="SQL Server">
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#">
-      <br><br>
-      <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET">
     </td>
   </tr>
 </table>
@@ -108,10 +105,4 @@ I am an **Information Technology Third-year Student** at **Ho Chi Minh City Open
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kimnganvvv&show_icons=true&theme=radical" alt="Kim Ngan's GitHub Stats" />
-</p>
-
 Let's connect! Feel free to reach out via my [LinkedIn](https://linkedin.com/in/ntkina205) or email me at [ngan.tknguyen05@gmail.com](mailto:ngan.tknguyen05@gmail.com).
-README.md
-Đang hiển thị README.md.
